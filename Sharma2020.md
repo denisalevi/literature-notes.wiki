@@ -1,7 +1,11 @@
 # eIF2α controls memory consolidation via excitatory and somatostatin neurons
 > Sharma,
-> Sood*, Khlaifia*, Eslamizade*, ... (+10),
+> Sood*, Khlaifia*, Eslamizade*,
+> [\[...\]](https://www.nature.com/articles/s41586-020-2805-8)
 > Khoutorsky+, Lacaille+, Rosenblum+, Sonenberg+
+> (Nature, 2020)
+
+**[Publication link](https://www.nature.com/articles/s41586-020-2805-8)**
 
 ## Summary
 - Two autonomous (but complementary) memory consolidation processes mediated
@@ -26,7 +30,7 @@
   - Tone paired with mild foot shock
   - In two different contexts
     
-    [[images/Scharma2020-Fig-1d.png|Fig. 1D|width=400px]]
+    [[images/Sharma2020-Fig-1d.png|Fig. 1D|width=400px]]
 
     
     
@@ -45,14 +49,14 @@
 ### Cell-type-specific ablation of p-eIF2α
 - Transgenic mice, where phosphorylation of p-eIF2α was ablated in EXC or INH
 
-## p-eIF2α ablation in EXC
+### p-eIF2α ablation in EXC
 - No difference in short-term memory (STM, 1h)
 - More freezing after 24h (LTM) with p-eIF2α ablation
   - Ablation in EXC leads to memory enhancement!
   - Selective reduction of EXC in forebrain enhances memory consolidation
 - No difference for LTM in open field test
 
-## More sections I skipped:
+### More sections I skipped:
 - p-eIF2α ablation in INH
 - LTP protocols, stimulation of Schaffer Collaterals etc.
 - Details on protein synthesis mechanism
